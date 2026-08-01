@@ -1,0 +1,379 @@
+{
+  "kpis": {
+    "totalTitles": 8807,
+    "startYear": 1925,
+    "endYear": 2021,
+    "movies": 6131,
+    "tvShows": 2676
+  },
+  "trend": [
+    {
+      "year": 2008,
+      "Movie": 1,
+      "TVShow": 1
+    },
+    {
+      "year": 2009,
+      "Movie": 2,
+      "TVShow": 0
+    },
+    {
+      "year": 2010,
+      "Movie": 1,
+      "TVShow": 0
+    },
+    {
+      "year": 2011,
+      "Movie": 13,
+      "TVShow": 0
+    },
+    {
+      "year": 2012,
+      "Movie": 3,
+      "TVShow": 0
+    },
+    {
+      "year": 2013,
+      "Movie": 6,
+      "TVShow": 5
+    },
+    {
+      "year": 2014,
+      "Movie": 19,
+      "TVShow": 5
+    },
+    {
+      "year": 2015,
+      "Movie": 56,
+      "TVShow": 26
+    },
+    {
+      "year": 2016,
+      "Movie": 253,
+      "TVShow": 176
+    },
+    {
+      "year": 2017,
+      "Movie": 839,
+      "TVShow": 349
+    },
+    {
+      "year": 2018,
+      "Movie": 1237,
+      "TVShow": 412
+    },
+    {
+      "year": 2019,
+      "Movie": 1424,
+      "TVShow": 592
+    },
+    {
+      "year": 2020,
+      "Movie": 1284,
+      "TVShow": 595
+    },
+    {
+      "year": 2021,
+      "Movie": 993,
+      "TVShow": 505
+    }
+  ],
+  "releaseDist": [
+    {
+      "year": 1990,
+      "count": 22
+    },
+    {
+      "year": 1991,
+      "count": 17
+    },
+    {
+      "year": 1992,
+      "count": 23
+    },
+    {
+      "year": 1993,
+      "count": 28
+    },
+    {
+      "year": 1994,
+      "count": 22
+    },
+    {
+      "year": 1995,
+      "count": 25
+    },
+    {
+      "year": 1996,
+      "count": 24
+    },
+    {
+      "year": 1997,
+      "count": 38
+    },
+    {
+      "year": 1998,
+      "count": 36
+    },
+    {
+      "year": 1999,
+      "count": 39
+    },
+    {
+      "year": 2000,
+      "count": 37
+    },
+    {
+      "year": 2001,
+      "count": 45
+    },
+    {
+      "year": 2002,
+      "count": 51
+    },
+    {
+      "year": 2003,
+      "count": 61
+    },
+    {
+      "year": 2004,
+      "count": 64
+    },
+    {
+      "year": 2005,
+      "count": 80
+    },
+    {
+      "year": 2006,
+      "count": 96
+    },
+    {
+      "year": 2007,
+      "count": 88
+    },
+    {
+      "year": 2008,
+      "count": 136
+    },
+    {
+      "year": 2009,
+      "count": 152
+    },
+    {
+      "year": 2010,
+      "count": 194
+    },
+    {
+      "year": 2011,
+      "count": 185
+    },
+    {
+      "year": 2012,
+      "count": 237
+    },
+    {
+      "year": 2013,
+      "count": 288
+    },
+    {
+      "year": 2014,
+      "count": 352
+    },
+    {
+      "year": 2015,
+      "count": 560
+    },
+    {
+      "year": 2016,
+      "count": 902
+    },
+    {
+      "year": 2017,
+      "count": 1032
+    },
+    {
+      "year": 2018,
+      "count": 1147
+    },
+    {
+      "year": 2019,
+      "count": 1030
+    },
+    {
+      "year": 2020,
+      "count": 953
+    },
+    {
+      "year": 2021,
+      "count": 592
+    }
+  ],
+  "genreDist": [
+    {
+      "genre": "International Movies",
+      "count": 2752
+    },
+    {
+      "genre": "Dramas",
+      "count": 2427
+    },
+    {
+      "genre": "Comedies",
+      "count": 1674
+    },
+    {
+      "genre": "International TV Shows",
+      "count": 1351
+    },
+    {
+      "genre": "Documentaries",
+      "count": 869
+    },
+    {
+      "genre": "Action & Adventure",
+      "count": 859
+    },
+    {
+      "genre": "TV Dramas",
+      "count": 763
+    },
+    {
+      "genre": "Independent Movies",
+      "count": 756
+    },
+    {
+      "genre": "Children & Family Movies",
+      "count": 641
+    },
+    {
+      "genre": "Romantic Movies",
+      "count": 616
+    }
+  ],
+  "ratingDist": [
+    {
+      "rating": "TV-MA",
+      "count": 3207
+    },
+    {
+      "rating": "TV-14",
+      "count": 2160
+    },
+    {
+      "rating": "TV-PG",
+      "count": 863
+    },
+    {
+      "rating": "R",
+      "count": 799
+    },
+    {
+      "rating": "PG-13",
+      "count": 490
+    },
+    {
+      "rating": "TV-Y7",
+      "count": 334
+    },
+    {
+      "rating": "TV-Y",
+      "count": 307
+    },
+    {
+      "rating": "PG",
+      "count": 287
+    },
+    {
+      "rating": "TV-G",
+      "count": 220
+    },
+    {
+      "rating": "NR",
+      "count": 80
+    }
+  ],
+  "topDirectors": [
+    {
+      "director": "Rajiv Chilaka",
+      "count": 19
+    },
+    {
+      "director": "Ra\u00fal Campos, Jan Suter",
+      "count": 18
+    },
+    {
+      "director": "Suhas Kadav",
+      "count": 16
+    },
+    {
+      "director": "Marcus Raboy",
+      "count": 16
+    },
+    {
+      "director": "Jay Karas",
+      "count": 14
+    },
+    {
+      "director": "Cathy Garcia-Molina",
+      "count": 13
+    },
+    {
+      "director": "Youssef Chahine",
+      "count": 12
+    },
+    {
+      "director": "Martin Scorsese",
+      "count": 12
+    },
+    {
+      "director": "Jay Chapman",
+      "count": 12
+    },
+    {
+      "director": "Steven Spielberg",
+      "count": 11
+    }
+  ],
+  "topCountries": [
+    {
+      "country": "United States",
+      "count": 3689
+    },
+    {
+      "country": "India",
+      "count": 1046
+    },
+    {
+      "country": "United Kingdom",
+      "count": 804
+    },
+    {
+      "country": "Canada",
+      "count": 445
+    },
+    {
+      "country": "France",
+      "count": 393
+    },
+    {
+      "country": "Japan",
+      "count": 318
+    },
+    {
+      "country": "Spain",
+      "count": 232
+    },
+    {
+      "country": "South Korea",
+      "count": 231
+    },
+    {
+      "country": "Germany",
+      "count": 226
+    },
+    {
+      "country": "Mexico",
+      "count": 169
+    }
+  ]
+}
